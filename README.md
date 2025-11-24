@@ -37,24 +37,24 @@
 ## 기능 구현 목록(ToDo List)
 
 - **MainController (컨트롤러)**
-    - [ ]  **run()**: 시뮬레이션 전체 흐름 제어 및 최종 예외 처리
+    - [x]  **run()**: 시뮬레이션 전체 흐름 제어 및 최종 예외 처리
         - **플레이어 설정**: 사용자(USER) 및 가상 플레이어 4명 생성.
         - **시뮬레이션 실행**: `SimulationManager.runSimulation()`을 호출하여 30일간의 경쟁 진행.
         - **예외 처리**: `try-catch`를 통해 최상위 레벨에서 `IllegalArgumentException`을 포착하고 에러 메시지 출력.
 - **InputView (입력)**
-    - [ ]  **readUserAction()**: "행동을 선택하세요: 1.매수 2.매도 3.관망" 출력 후 행동 입력받아 반환.
+    - [x]  **readUserAction()**: "행동을 선택하세요: 1.매수 2.매도 3.관망" 출력 후 행동 입력받아 반환.
         - **유효성 검사**: 1, 2, 3 이외의 값 입력 시 `IllegalArgumentException` 발생 및 재입력.
-    - [ ]  **readInvestmentAmount()**: "투자 금액을 입력하세요" 출력 후 금액 입력받아 반환.
+    - [x]  **readInvestmentAmount()**: "투자 금액을 입력하세요" 출력 후 금액 입력받아 반환.
         - **유효성 검사**: 정수가 아니거나 0 이하의 값 입력 시 `IllegalArgumentException` 발생 및 재입력.
 - **OutputView (출력)**
-    - [ ]  **printDailyReport(int day, long price, List<Player> players)**:
+    - [x]  **printDailyReport(int day, long price, List<Player> players)**:
         - "DAY N / 30 | 현재 시장 가격: N원" 헤더 출력.
         - 각 플레이어의 잔액, 보유 자산, 현재 수익률을 계산하여 출력.
-    - [ ]  **printFinalRanking(List<Player> players, long finalPrice)**:
+    - [x]  **printFinalRanking(List<Player> players, long finalPrice)**:
         - "30일 최종 순위 보고서" 헤더 출력.
         - 플레이어들을 **최종 수익률 내림차순**으로 정렬.
         - 1위부터 5위까지 순위, 이름, 최종 평가 자산, 수익률을 형식에 맞춰 출력.
-    - [ ]  **printErrorMessage(String message)**: 예외 발생 시 "[ERROR]" 메시지 출력.
+    - [x]  **printErrorMessage(String message)**: 예외 발생 시 "[ERROR]" 메시지 출력.
 - **Player (모델 - 플레이어)**
     - 속성: `name` (String), `balance` (long), `holdings` (long), `initialInvestment` (double)
     - [x]  **Player(String name)**: 초기 자본금 1,000,000원으로 플레이어 초기화.
@@ -77,7 +77,7 @@
         - 결정된 행동에 따라 플레이어의 `buyAsset` 또는 `sellAsset` 실행.
         - 잔액/보유량 부족 예외 발생 시 자동으로 **관망(HOLD)** 처리.
 - **SimulationManager (서비스 - 게임 로직)**
-    - [ ]  **runSimulation(List<Player> players, Market market, InputView inputView, OutputView outputView, ActionDecider decider)**:
+    - [x]  **runSimulation(List<Player> players, Market market, InputView inputView, OutputView outputView, ActionDecider decider)**:
         - **30일 루프 실행**: 1일부터 30일까지 반복.
         - **일일 보고**: `OutputView.printDailyReport()` 호출.
         - **사용자 행동**: `InputView`를 통해 입력받은 행동 실행.
