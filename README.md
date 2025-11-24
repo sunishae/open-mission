@@ -65,15 +65,15 @@
     - [x]  **calculateProfitRate(long assetPrice)**: 현재가 기준 평가액과 초기 자본금을 비교하여 수익률(%) 계산 후 반환.
 - **Market (모델 - 시장 환경)**
     - 속성: `assetPrice` (long)
-    - [ ]  **updateDailyPrice()**:
+    - [x]  **updateDailyPrice()**:
         - 전일 대비 **10% ~ +10%** 사이의 무작위 등락률 적용.
         - 가격이 1원 미만으로 떨어지지 않도록 보정 후 현재가 업데이트.
-    - [ ]  **getAssetPrice()**: 현재 시장 가격 반환.
+    - [x]  **getAssetPrice()**: 현재 시장 가격 반환.
 - **ActionDecider (서비스 - 가상 플레이어 행동)**
-    - [ ]  **decideVirtualAction()**:
+    - [x]  **decideVirtualAction()**:
         - 0~9 사이의 난수를 생성하여 행동(BUY, SELL, HOLD) 결정.
         - 매수(0~3), 매도(4~7), 관망(8~9) 확률 적용.
-    - [ ]  **executeVirtualAction(Player player, Action action, long assetPrice)**:
+    - [x]  **executeVirtualAction(Player player, Action action, long assetPrice)**:
         - 결정된 행동에 따라 플레이어의 `buyAsset` 또는 `sellAsset` 실행.
         - 잔액/보유량 부족 예외 발생 시 자동으로 **관망(HOLD)** 처리.
 - **SimulationManager (서비스 - 게임 로직)**
