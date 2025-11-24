@@ -87,3 +87,33 @@
 
 
 ---
+
+## 📁 미션 최종 파일 구조
+
+```
+src
+├── main
+│   └── java
+│       └── competition
+│           ├── Application.java              // 실행 진입점 및 객체 조립 (Composition Root)
+│           ├── controller
+│           │   └── MainController.java       // 30일 시뮬레이션 흐름 제어 및 최종 예외 처리
+│           ├── domain
+│           │   ├── Player.java               // 플레이어 상태 모델 (잔액, 보유 자산)
+│           │   ├──  Market.java              // 시장 변동성 모델 (현재 가격 및 변동 로직)
+│           │   ├── SimulationManager.java    // 30일 루프 실행 및 상태 업데이트 흐름 관리
+│           │   ├──  ReportAnalyzer.java      // 최종 순위 및 수익률 보고서 데이터 분석
+│           │   └── ActionDecider.java        // 가상 플레이어 행동 결정 로직 및 실행 유틸리티
+│           └── view
+│               ├── InputView.java            // 사용자 입력(행동, 금액) 담당 및 재입력 루프 관리
+│               └── OutputView.java           // 결과 및 통계 출력 포맷팅
+└── test
+    └── java
+        └── competition
+            └── domain
+                ├── PlayerTest.java
+                ├──  MarketTest.java
+                ├── SimulationManagerTest.java
+                ├── ReportAnalyzerTest.java
+                └── ActionDeciderTest.java
+```
