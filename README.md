@@ -57,12 +57,12 @@
     - [ ]  **printErrorMessage(String message)**: 예외 발생 시 "[ERROR]" 메시지 출력.
 - **Player (모델 - 플레이어)**
     - 속성: `name` (String), `balance` (long), `holdings` (long), `initialInvestment` (double)
-    - [ ]  **Player(String name)**: 초기 자본금 1,000,000원으로 플레이어 초기화.
-    - [ ]  **buyAsset(long amount, long assetPrice)**: 지정된 금액만큼 자산 매수.
+    - [x]  **Player(String name)**: 초기 자본금 1,000,000원으로 플레이어 초기화.
+    - [x]  **buyAsset(long amount, long assetPrice)**: 지정된 금액만큼 자산 매수.
         - **잔액 검사**: 잔액 부족 시 `IllegalArgumentException`.
-    - [ ]  **sellAsset(long amount, long assetPrice)**: 지정된 금액만큼 자산 매도.
+    - [x]  **sellAsset(long amount, long assetPrice)**: 지정된 금액만큼 자산 매도.
         - **보유량 검사**: 보유 자산 부족 시 `IllegalArgumentException`.
-    - [ ]  **calculateProfitRate(long assetPrice)**: 현재가 기준 평가액과 초기 자본금을 비교하여 수익률(%) 계산 후 반환.
+    - [x]  **calculateProfitRate(long assetPrice)**: 현재가 기준 평가액과 초기 자본금을 비교하여 수익률(%) 계산 후 반환.
 - **Market (모델 - 시장 환경)**
     - 속성: `assetPrice` (long)
     - [ ]  **updateDailyPrice()**:
