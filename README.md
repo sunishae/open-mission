@@ -85,3 +85,5 @@
         - **시장 변동**: `Market.updateDailyPrice()`로 다음날 가격 결정.
         - **최종 결과**: 루프 종료 후 `OutputView.printFinalRanking()` 호출.
 
+
+---
